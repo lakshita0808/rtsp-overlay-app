@@ -1,0 +1,28 @@
+# npm install automatically installs from package.json
+# This is a reference list of key dependencies
+
+# Frontend Dependencies (installed via npm)
+# Core
+react@18.2.0              # React library
+react-dom@18.2.0          # React DOM rendering
+
+# HTTP Client
+axios@1.6.0               # Promise-based HTTP client
+
+# Drag & Drop
+react-rnd@10.4.1          # Resizable, draggable components
+
+# Video Streaming
+hls.js@1.4.0              # HLS video streaming support
+
+# Development Tools (included by react-scripts)
+react-scripts@5.0.1       # Create React App build tools
+
+# To install all dependencies:
+# npm install
+#
+# To add a new dependency:
+# npm install package-name
+#
+# To update all dependencies:
+# npm update
